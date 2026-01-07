@@ -1,0 +1,307 @@
+{
+  "heading": "G6_Properties Of Multiplication",
+  "topics": [
+    {
+        "heading": "Properties Of Multiplication",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": [" Use multiplication properties to determine the correct missing value:<br>72 × 14 = ? × 72"],
+    "options": [
+      { "text": "4" },
+      { "text": "72" },
+      { "text": "0" },
+      { "text": "14" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 2,
+    "question": [" Use the properties of multiplication to find the missing number:<br>528 × 1 = ?"],
+    "options": [
+      { "text": "528" },
+      { "text": "0" },
+      { "text": "1" },
+      { "text": "527" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": [" Find the product using multiplication properties:<br>412 × 0 = ____"],
+    "options": [
+      { "text": "412" },
+      { "text": "0" },
+      { "text": "1" },
+      { "text": "4120" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": [" Fill in the blank using multiplication properties:<br>(18 × 7) × 2 = 18 × (__ × __)"],
+    "options": [
+      { "text": "7 × 2" },
+      { "text": "18 × 7" },
+      { "text": "18 × 2" },
+      { "text": "14 × 3" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": [" Use the properties of multiplication to fill in the blank:<br>32 × 9 = (30 × 9) + (__ × 9)"],
+    "options": [
+      { "text": "3" },
+      { "text": "1" },
+      { "text": "9" },
+      { "text": "2" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 6,
+    "question": [" What should you multiply first in 4 × 25 × 10 to make it easiest to calculate?"],
+    "options": [
+      { "text": "4 × 25" },
+      { "text": "25 × 10" },
+      { "text": "4 × 10" },
+      { "text": "None of these" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": [" Which of the following correctly shows the Commutative Property?"],
+    "options": [
+      { "text": "4 × 9 = 3 × 15" },
+      { "text": "(5 × 8) × 2 = 5 × (8 × 2)" },
+      { "text": "11 × 6 = 6 × 11" },
+      { "text": "1 × 20 = 20" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": [" Which equation correctly demonstrates the Associative Property?"],
+    "options": [
+      { "text": "4 × (3 × 5) = (4 × 3) × 5" },
+      { "text": "7 × 9 = 9 × 7" },
+      { "text": "2 × (4 × 9) = (6 × 3) × 4" },
+      { "text": "8 × 1 = 8" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": [" Which equation incorrectly applies the Distributive Property?"],
+    "options": [
+      { "text": "9 × (4 + 6) = (9 × 4) + (9 × 6)" },
+      { "text": "5 × (8 + 2) = (5 × 8) + (5 × 2)" },
+      { "text": "6 × (3 + 5) = (6 + 3) + (6 + 5)" },
+      { "text": "3 × (7 + 2) = (3 × 7) + (3 × 2)" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": [" Choose the best order to multiply for easy mental calculation:<br> 3 × 50 × 2"],
+    "options": [
+      { "text": "(3 × 2) × 50" },
+      { "text": "(3 × 50) × 2" },
+      { "text": "3 × (50 + 2)" },
+      { "text": "(50 × 2) × 3" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 11,
+    "question": [" Write the missing operation in this solution for 8 × 47:<br>(8 × 40) ___ (8 × 7)"],
+    "options": [
+      { "text": "+" },
+      { "text": "×" },
+      { "text": "−" },
+      { "text": "=" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": [" John wants to compute 12 × 69. He rewrites it as:<br>12 × 69 = (12 × 70) − (12 × ___)"],
+    "options": [
+      { "text": "0" },
+      { "text": "1" },
+      { "text": "2" },
+      { "text": "3" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": ["Use the distributive property of multiplication to find the missing number.<br>(6 × 5) + (6 × 40) = ______ × 45"],
+    "input": [""],
+    "answer": ["6"]
+  },
+  {
+    "questionNo": 14,
+    "question": ["Find the missing number inside the bracket<br>(7 × 12) + (7 × 8) = 7 × (______ + 8)"],
+    "input": [""],
+    "answer": ["12"]
+  },
+  {
+    "questionNo": 15,
+    "question": ["Work out the missing number<br>(9 × 4) + (9 × 16) = ______ × (4 + 16)"],
+    "input": [""],
+    "answer": ["9"]
+  },
+  {
+    "questionNo": 16,
+    "question": ["Work out the missing number<br>(8 × 9) + (8 × ______) = 8 × 17"],
+    "input": [""],
+    "answer": ["8"]
+  },
+  {
+    "questionNo": 17,
+    "question": [" Complete the distributive form<br>(6 × 15) + (6 × 5) = 6 × (______ + 5)"],
+    "input": [""],
+    "answer": ["15"]
+  },
+  {
+    "questionNo": 18,
+    "question": [" You are given 2 × 4 × 5. Which method is fastest?"],
+    "options": [
+      { "text": "2 × 4 first" },
+      { "text": "2 × 5 first" },
+      { "text": "4 × 5 first" },
+      { "text": "None" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": [" What is the best order to multiply 6 × 25 × 8?"],
+    "options": [
+      { "text": "(6 × 8) × 25" },
+      { "text": "(25 × 8) × 6" },
+      { "text": "(6 × 25) × 8" },
+      { "text": "6 × (25 + 8)" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 20,
+    "question": [" Which gives the easiest way to calculate 2 × 10 × 15?"],
+    "options": [
+      { "text": "A) (2 × 10) × 15" },
+      { "text": "B) (10 × 15) × 2" },
+      { "text": "C) (2 × 15) × 10" },
+      { "text": "Both A and C" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 21,
+    "question": [" What should you multiply first in 7 × 2 × 5 × 4?"],
+    "options": [
+      { "text": "7 × 2" },
+      { "text": "2 × 5" },
+      { "text": "5 × 4" },
+      { "text": "7 × 5" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 22,
+    "question": [" Rewrite 14 × 98 using a near number.<br>14 × 98 = (14 × 100) − (14 × ___)"],
+    "options": [
+      { "text": "1" },
+      { "text": "2" },
+      { "text": "3" },
+      { "text": "0" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 23,
+    "question": [" Write the missing operation in this solution for 7 × 29:<br>(7 × 30) ___ (7 × 1)"],
+    "options": [
+      { "text": "+" },
+      { "text": "×" },
+      { "text": "−" },
+      { "text": "=" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 24,
+    "question": [" Which method solves 9 × 5 × 12 fastest?"],
+    "options": [
+      { "text": "(9 × 12) × 5" },
+      { "text": "(9 × 5) × 12" },
+      { "text": "5 × 12 × 9" },
+      { "text": "(12 × 5) × 9" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 25,
+    "question": [" To make mental multiplication easy, what should you multiply first in 8 × 25 × 16?"],
+    "options": [
+      { "text": "8 × 25" },
+      { "text": "25 × 16" },
+      { "text": "8 × 16" },
+      { "text": "16 × 25" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 26,
+    "question": ["If we put > sign in the blank, the following mathematical sentence becomes correct:<br>15 × 8 ____ 3 × 5 × 7<br>State whether the above statement is True or False."],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 27,
+    "question": ["If we put > sign in the blank, the following mathematical sentence becomes correct:<br>28 × 5 ____ 4 × 7 × 5<br>State whether the above statement is True or False."],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 28,
+    "question": ["If we put = sign in the blank, the following mathematical sentence becomes correct:<br>42 × 4 ____ 6 × 7 × 4<br>State whether the above statement is True or False."],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 29,
+    "question": ["If we put > sign in the blank, the following mathematical sentence becomes correct:<br>25 × 9 ____ 3 × 5 × 15<br>State whether the above statement is True or False."],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 30,
+    "question": ["If we put < sign in the blank, the following mathematical sentence becomes correct:<br>18 × 7 ____ 3 × 6 × 8<br>State whether the above statement is True or False."],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  }
+]
+
+
+      }
+  ]
+}
